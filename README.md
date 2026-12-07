@@ -17,3 +17,6 @@ masmoudi naziha
 
 ## Licence
 MIT License
+Méthode
+
+Le taux de croissance est calculé via la phase exponentielle.
